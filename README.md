@@ -76,6 +76,14 @@ Sou apaixonado por aprender na prática, construir projetos web e explorar **ló
   />
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fabio-f-salvador/fabio-f-salvador/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fabio-f-salvador/fabio-f-salvador/output/github-snake.svg" />
+    <img alt="Animação da cobrinha comendo as contribuições do GitHub" src="https://raw.githubusercontent.com/fabio-f-salvador/fabio-f-salvador/output/github-snake.svg" />
+  </picture>
+</p>
+
 ---
 
 ## 🚀 Motivacional
