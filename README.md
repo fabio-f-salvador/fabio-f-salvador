@@ -59,7 +59,7 @@ Me chamo **Fábio Salvador Profeta de Andrade**, tenho 19 anos e sou natural de 
     <img
         alt="GitHub Stats"
         height="185"
-        src="https://github-stats-extended.vercel.app/api?username=fabio-f-salvador&show_icons=true&theme=dracula&include_all_commits=true&locale=pt-br"
+        src="https://github-stats-extended.vercel.app/api?username=fabio-f-salvador&show_icons=true&theme=dracula&include_all_commits=true&locale=pt-br&custom_title=Estat%C3%ADsticas%20do%20GitHub%20de%20F%C3%A1bio%20Salvador"
     />
     <img
         alt="Linguagens mais usadas"
