@@ -1,5 +1,9 @@
 # 👨‍💻 Olá 👋, eu sou o Fábio Salvador
 
+<p align="left">
+  <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3200&pause=1200&color=FF79C6&vCenter=true&width=580&height=32&lines=Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o+na+UFOP;Explorando+Web%2C+Python%2C+Java+e+SQL;Transformando+curiosidade+em+c%C3%B3digo" />
+</p>
+
 🎓 **Estudante de Sistemas de Informação (UFOP) | Estudante de TI**  
 🇧🇷 Minas Gerais, Brasil
 
@@ -22,6 +26,7 @@ Sou apaixonado por aprender na prática, construir projetos web e explorar **ló
   <a href="https://github.com/fabio-f-salvador?tab=followers">
     <img alt="Seguidores" title="Me siga no GitHub" src="https://custom-icon-badges.demolab.com/github/followers/fabio-f-salvador?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white" />
   </a>
+  <img alt="Visitas no perfil" title="Visitas no perfil" src="https://komarev.com/ghpvc/?username=fabio-f-salvador&label=VISITAS&color=8b5cf6&style=for-the-badge" />
 </p>
 
 ---
