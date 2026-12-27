@@ -1,11 +1,11 @@
 # 👨‍💻 Olá 👋, eu sou o Fábio Salvador
 
 <p align="left">
-  <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3200&pause=1200&color=FF79C6&vCenter=true&width=580&height=32&lines=Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o+na+UFOP;Explorando+Web%2C+Python%2C+Java+e+SQL;Transformando+curiosidade+em+c%C3%B3digo" />
+  <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1200&color=FF79C6&vCenter=true&width=700&height=40&lines=Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o+na+UFOP;Explorando+Web%2C+Python%2C+Java+e+SQL;Transformando+curiosidade+em+c%C3%B3digo" />
 </p>
 
-🎓 **Estudante de Sistemas de Informação (UFOP) | Estudante de TI**  
-🇧🇷 Minas Gerais, Brasil
+### 🎓 Estudante de Sistemas de Informação (UFOP) | Estudante de TI
+#### 🇧🇷 Minas Gerais, Brasil
 
 Me chamo **Fábio Salvador Profeta de Andrade**, tenho 19 anos e sou natural de Minas Gerais.  
 Atualmente curso **Sistemas de Informação** na **UFOP** (Universidade Federal de Ouro Preto), buscando me aprofundar cada vez mais no universo da tecnologia.
@@ -93,10 +93,9 @@ Sou apaixonado por aprender na prática, construir projetos web e explorar **ló
 
 ## 🚀 Motivacional
 
-> _"Aprender tecnologia não é apenas escrever código —  
-> é transformar curiosidade em soluções reais que evoluem a cada projeto."_
+> ### _"Aprender tecnologia não é apenas escrever código — é transformar curiosidade em soluções reais que evoluem a cada projeto."_
 
 ---
 
-⭐ Se gostou de algum projeto, considere deixar uma estrela no repositório  
-🤝 Sempre aberto a novos aprendizados, colaborações e boas ideias
+#### ⭐ Se gostou de algum projeto, considere deixar uma estrela no repositório
+#### 🤝 Sempre aberto a novos aprendizados, colaborações e boas ideias
