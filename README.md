@@ -78,7 +78,7 @@ Sou apaixonado por aprender na prática, construir projetos web e explorar **ló
 
 ---
 
-## 🚀 Filosofia
+## 🚀 Motivacional
 
 > _"Aprender tecnologia não é apenas escrever código —  
 > é transformar curiosidade em soluções reais que evoluem a cada projeto."_
